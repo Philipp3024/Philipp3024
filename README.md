@@ -8,4 +8,4 @@ a few small Projetcts.
 
 My Goal is to master C and then Move on to C++ and C#.
 
-I also have a bit of Experience in Audio engineering and the Guiar.
+I also have a bit of Experience in Audio engineering and the Guitar.
